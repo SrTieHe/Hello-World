@@ -1,2 +1,4 @@
 # Hello-World
-The first versioned repository
+The first versioned repository.
+
+Repository created during live class.
